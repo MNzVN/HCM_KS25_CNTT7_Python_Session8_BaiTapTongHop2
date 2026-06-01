@@ -20,9 +20,6 @@ while True:
 
     match choice:
 
-        # ==========================
-        # CHỨC NĂNG 1
-        # ==========================
         case "1":
             shop_name = input("Nhập tên shop: ")
             if shop_name.strip() == "":
@@ -58,9 +55,6 @@ while True:
             print("Mô tả chữ thường:", description_clean.lower())
             print("Mô tả chữ hoa:", description_clean.upper())
 
-        # ==========================
-        # CHỨC NĂNG 2
-        # ==========================
         case "2":
 
             shop = input("Nhập tên shop: ")
@@ -81,9 +75,6 @@ while True:
             print("Tên shop ban đầu:", original_name)
             print("Tên shop chuẩn hóa:", shop)
 
-        # ==========================
-        # CHỨC NĂNG 3
-        # ==========================
         case "3":
 
             coupon = input("Nhập mã giảm giá: ")
@@ -114,9 +105,6 @@ while True:
                 print("Danh sách mã giảm giá:")
                 print(coupon_list)
 
-        # ==========================
-        # CHỨC NĂNG 4
-        # ==========================
         case "4":
 
             if description.strip() == "":
@@ -143,15 +131,9 @@ while True:
                 print("Mô tả sau thay thế:")
                 print(new_description)
 
-        # ==========================
-        # CHỨC NĂNG 5
-        # ==========================
         case "5":
             print("Thoát chương trình")
             break
 
-        # ==========================
-        # EDGE CASE MENU
-        # ==========================
         case _:
             print("Lựa chọn không hợp lệ")
